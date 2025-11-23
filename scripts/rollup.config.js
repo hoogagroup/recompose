@@ -79,16 +79,16 @@ export default [
     plugins: [babel(getBabelOptions({ useESModules: false }))],
   },
 
-  {
-    input,
-    output: {
-      file: `${outDir}/${libraryName}.esm.js`,
-      format: 'es',
-    },
-    external: isExternal,
-    plugins: [
-      babel(getBabelOptions({ useESModules: true })),
-      sizeSnapshot({ matchSnapshot }),
-    ],
-  },
+  // {
+  //   input,
+  //   output: {
+  //     file: `${outDir}/${libraryName}.esm.js`,
+  //     format: 'es',
+  //   },
+  //   external: isExternal,
+  //   plugins: [
+  //     babel(getBabelOptions({ useESModules: true })),
+  //     sizeSnapshot({ matchSnapshot }),
+  //   ],
+  // },
 ]
